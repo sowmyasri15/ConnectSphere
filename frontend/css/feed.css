@@ -1,0 +1,15 @@
+.feed-list { display: grid; gap: 20px; }
+.post-card { padding: 20px; border: 1px solid #e5e7eb; }
+.post-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.post-user { display: flex; align-items: center; gap: 10px; }
+.post-user img { width: 46px; height: 46px; border-radius: 50%; }
+.post-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.post-actions button {
+  padding: 8px 12px; border-radius: 999px; border: none; cursor: pointer;
+  background: #f8fafc; color: #111827; transition: all 0.25s ease;
+}
+.post-actions button:hover { background: #e2e8f0; transform: translateY(-1px); }
+.post-image { margin: 12px 0; border-radius: 18px; height: 360px; width: 100%; object-fit: cover; }
+.comment-box { display: flex; gap: 10px; margin-top: 10px; }
+.comment-box input { flex: 1; margin-bottom: 0; }
+.comment-box button { min-height: 46px; }

@@ -1,0 +1,25 @@
+@media (max-width: 1024px) {
+  .hero-content, .contact-card { grid-template-columns: 1fr; }
+  .feature-grid, .post-preview-grid, .footer-grid { grid-template-columns: 1fr 1fr; }
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { position: static; height: auto; }
+  .main-content { padding: 24px; }
+}
+
+@media (max-width: 768px) {
+  .hero, .features, .preview-section, .page-section, .main-content { padding: 22px; }
+  .navbar { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .nav-links { width: 100%; justify-content: space-between; }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .feature-grid, .post-preview-grid, .footer-grid, .stats-grid, .profile-grid { grid-template-columns: 1fr; }
+  .contact-card { padding: 18px; }
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 18px 18px 28px; }
+  .nav-links { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .auth-card { padding: 22px; }
+  .post-image { height: 240px; }
+  .profile-meta { flex-direction: column; align-items: flex-start; }
+}

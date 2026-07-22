@@ -1,0 +1,8 @@
+.profile-card { padding: 24px; }
+.profile-banner { position: relative; overflow: hidden; }
+.profile-banner img { height: 220px; width: 100%; object-fit: cover; }
+.profile-info { margin-top: 16px; }
+.profile-stats { display: flex; gap: 16px; margin: 16px 0; flex-wrap: wrap; }
+.profile-stats > div { background: #f8fafc; padding: 12px 14px; border-radius: 14px; min-width: 110px; }
+.profile-grid { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.profile-grid .post-card { min-height: 100%; }

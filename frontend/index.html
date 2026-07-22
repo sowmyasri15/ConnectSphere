@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectSphere | Social Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="brand">ConnectSphere</div>
+        <button class="nav-toggle" type="button">☰</button>
+        <div class="nav-links">
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a href="login.html" class="btn btn-secondary">Login</a>
+          <a href="register.html" class="btn btn-primary">Join Now</a>
+        </div>
+      </nav>
+      <div class="hero-content">
+        <div>
+          <h1>Share moments. Build connections.</h1>
+          <p>Discover inspiring stories, create lasting memories, and grow your network in a beautifully designed social space.</p>
+          <div class="hero-actions">
+            <a href="register.html" class="btn btn-primary">Create Account</a>
+            <a href="feed.html" class="btn btn-secondary">Explore Feed</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="Social preview" />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="features">
+        <div class="section-heading">
+          <h2>Why ConnectSphere?</h2>
+          <p>Everything you need for a polished, modern social experience.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Profiles</h3>
+            <p>Showcase your identity with polished profiles and rich stories.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Posts & Media</h3>
+            <p>Create visual posts and share your daily highlights effortlessly.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Community</h3>
+            <p>Follow creators, engage with comments, and build meaningful relationships.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="preview-section">
+        <h2>Trending Posts Preview</h2>
+        <div id="previewPosts" class="post-preview-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <h3>ConnectSphere</h3>
+          <p>A modern social platform built with care for inspiring connections.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <p><a href="about.html">About</a><br /><a href="contact.html">Contact</a></p>
+        </div>
+        <div>
+          <h3>Get Started</h3>
+          <p><a href="register.html">Create account</a><br /><a href="login.html">Sign in</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

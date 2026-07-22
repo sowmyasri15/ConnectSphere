@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Post | ConnectSphere</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/feed.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">ConnectSphere</div>
+        <nav>
+          <a href="feed.html">Feed</a>
+          <a href="profile.html">Profile</a>
+          <a href="create-post.html">Create Post</a>
+          <a href="notifications.html">Notifications</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+      </aside>
+      <main class="main-content">
+        <div class="card">
+          <h2>Create New Post</h2>
+          <form id="createPostForm" enctype="multipart/form-data">
+            <input type="file" id="image" accept="image/*" required />
+            <img id="imagePreview" class="preview-image" alt="Preview" />
+            <textarea id="caption" placeholder="Write your caption..." required></textarea>
+            <button type="submit" class="btn btn-primary">Post</button>
+          </form>
+        </div>
+      </main>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/post.js"></script>
+  </body>
+</html>
